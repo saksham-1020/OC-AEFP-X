@@ -1,0 +1,14 @@
+# Global settings for OC-AEFP-X
+
+HEALTHY_CYCLE_LIMIT = 50
+LATENT_DIM = 16
+BATCH_SIZE = 256
+EPOCHS = 50
+
+SELECTED_SENSORS = [
+    's2','s3','s4','s7','s8','s9',
+    's11','s12','s13','s14','s15','s17'
+]
+
+DOMAIN_SHIFT_THRESHOLD = 2.5
+FAILURE_PERCENTILE = 95
